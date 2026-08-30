@@ -30,7 +30,7 @@ jobs:
           # Bundle + minify JS
           npx esbuild site/js/*.js --bundle --minify --outdir=dist/js
 
-          # Minify CSS (esbuild can do this too)
+          # Minify CSS
           npx esbuild site/css/*.css --minify --outdir=dist/css
 
       - name: Setup SSH
