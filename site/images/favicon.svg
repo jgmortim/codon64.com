@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="256" height="256">
-	<rect width="256" height="256" rx="38" ry="38" fill="#867596"/>
-	<text x="8" y="82" fill="#ff70a5" dominant-baseline="text-before-edge" font-family="Arial" font-size="156" font-weight="bold">C</text>
-	<text x="11" y="88" fill="#3e2354" dominant-baseline="text-before-edge" font-family="Arial" font-size="156" font-weight="bold">C</text>
-	<text x="100" y="25" fill="#3e2354" dominant-baseline="text-before-edge" font-family="Arial" font-size="132" font-weight="bold">64</text>
-	<text x="104" y="29" fill="#ff70a5" dominant-baseline="text-before-edge" font-family="Arial" font-size="132" font-weight="bold">64</text>
+	<rect width="256" height="256" rx="38" fill="#867596"/>
+	<g font-family="Arial" font-weight="bold">
+		<text x="8" y="222" font-size="156" fill="#ff70a5">C</text>
+		<text x="11" y="228" font-size="156" fill="#3e2354">C</text>
+		<text x="100" y="135" font-size="132" fill="#3e2354">64</text>
+		<text x="104" y="139" font-size="132" fill="#ff70a5">64</text>
+	</g>
 </svg>
