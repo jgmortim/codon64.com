@@ -18,13 +18,13 @@ jobs:
           node-version: 24
 
       - name: Install esbuild
-        run: npm install esbuild
+        run: npm install --no-save esbuild svgo
 
       - name: Build site
         run: |
           mkdir -p dist
 
-          # Copy static assets
+          # Copy static assets, excluding source JS and CSS
           rsync -av --exclude='*.js' --exclude='*.css' site/ dist/
 
           # Bundle + minify JS
@@ -32,6 +32,9 @@ jobs:
 
           # Minify CSS
           npx esbuild site/css/*.css --minify --outdir=dist/css
+          
+          # Minify SVGs
+          npx svgo -f dist/ -r
 
       - name: Setup SSH
         run: |
